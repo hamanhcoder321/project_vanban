@@ -1,0 +1,292 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* layout chính */
+.wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* siedbar */
+.sidebar {
+  width: 250px;
+  background-color: #343a40;
+  color: white;
+  padding-top: 20px;
+  flex-shrink: 0;
+}
+
+.sidebar-header {
+  padding: 10px 20px;
+  text-align: center;
+  border-bottom: 1px solid #444;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-list li a {
+  display: block;
+  padding: 10px 20px;
+  color: #ccc;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.menu-list li a:hover,
+.menu-list li.active a {
+  background-color: #007bff;
+  color: white;
+}
+
+/* main content */
+.main-content-area {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 10px 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.logo {
+  font-weight: bold;
+  color: #007bff;
+}
+
+/* content body */
+.content-body {
+  background-color: white;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.btn-add {
+  padding: 10px 14px;
+  background: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.btn-add:hover {
+  background: #218838;
+}
+
+.btn-edit {
+  color: #007bff;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.btn-delete {
+  color: #dc3545;
+  font-size: 16px;
+}
+
+.btn-edit:hover {
+  color: #0056b3;
+}
+
+.btn-delete:hover {
+  color: #a71d2a;
+}
+
+
+.filter-group select{
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.filter-btn {
+  padding: 8px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* phần bảng */
+.table-header-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table th,
+table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+table th {
+  background-color: #f2f2f2;
+}
+
+/* ptrang và footer */
+.pagination {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.pagination button {
+  margin-left: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #eee;
+  font-size: 14px;
+}
+.form-create {
+  background: #fff;
+  padding: 20px;
+  max-width: 600px;
+  margin: 20px auto;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #1877f2;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.btn-save {
+  background: #1877f2;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-save:hover {
+  background: #145dbf;
+}
+
+.btn-cancel {
+  background: #ccc;
+  color: #000;
+  padding: 10px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.btn-cancel:hover {
+  background: #aaa;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-box {
+  position: relative;
+  flex-grow: 1;
+  width: 100%;
+}
+
+.search-box .search-input {
+  width: 100%;
+  padding: 8px 12px 8px 36px; 
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.search-box .search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+  font-size: 14px;
+  pointer-events: none; 
+}
+
+.search-box .search-input:focus {
+  border-color: #1877f2;
+}
+
+.search-box .search-input:focus + .search-icon,
+.search-box .search-input:focus ~ .search-icon {
+  color: #1877f2;
+}
+
+.btn-search {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-search:hover {
+  background-color: #0056b3;
+}
